@@ -2,9 +2,46 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>com.apple.security.app-sandbox</key>
-    <true/>
-    <key>com.apple.security.files.user-selected.read-only</key>
-    <true/>
+	<!-- App Groups for sharing data between app and extensions -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.soheil.Nocturna</string>
+	</array>
+
+	<!-- Siri Intents -->
+	<key>com.apple.developer.siri</key>
+	<true/>
+
+	<!-- Push Notifications -->
+	<key>aps-environment</key>
+	<string>development</string>
+
+	<!-- Family Controls (Screen Time API) - Requires Apple approval -->
+	<key>com.apple.developer.family-controls</key>
+	<true/>
+
+	<!-- Background Modes -->
+	<key>com.apple.developer.usernotifications.time-sensitive</key>
+	<true/>
+
+	<!-- Location Services -->
+	<key>com.apple.developer.location.push</key>
+	<true/>
+
+	<!-- Network (for Philips Hue and smart home devices) -->
+	<key>com.apple.developer.networking.networkextension</key>
+	<array>
+		<string>app-proxy-provider</string>
+		<string>content-filter-provider</string>
+		<string>packet-tunnel-provider</string>
+		<string>dns-proxy</string>
+		<string>dns-settings</string>
+	</array>
+
+	<!-- Associated Domains (for universal links if needed) -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:nocturna.app</string>
+	</array>
 </dict>
 </plist>

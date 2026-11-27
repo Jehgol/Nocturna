@@ -7,40 +7,68 @@
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
-		632193642E6D654D000147D5 /* PBXContainerItemProxy */ = {
+		631B5F942EA72D1200151AD8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 6321934D2E6D654B000147D5 /* Project object */;
+			containerPortal = 631B5F792EA72D0F00151AD8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 632193542E6D654B000147D5;
+			remoteGlobalIDString = 631B5F802EA72D0F00151AD8;
 			remoteInfo = Nocturna;
 		};
-		6321936E2E6D654D000147D5 /* PBXContainerItemProxy */ = {
+		631B5F9E2EA72D1200151AD8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 6321934D2E6D654B000147D5 /* Project object */;
+			containerPortal = 631B5F792EA72D0F00151AD8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 632193542E6D654B000147D5;
+			remoteGlobalIDString = 631B5F802EA72D0F00151AD8;
 			remoteInfo = Nocturna;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		632193552E6D654B000147D5 /* Nocturna.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nocturna.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		632193632E6D654D000147D5 /* NocturnaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NocturnaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		6321936D2E6D654D000147D5 /* NocturnaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NocturnaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		631B5F812EA72D0F00151AD8 /* Nocturna.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nocturna.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		631B5F932EA72D1200151AD8 /* NocturnaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NocturnaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		631B5F9D2EA72D1200151AD8 /* NocturnaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NocturnaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		63092BD92EAB035E00FDE2D4 /* Exceptions for "NocturnaNotificationExtension" folder in "Nocturna" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 631B5F802EA72D0F00151AD8 /* Nocturna */;
+		};
+		63E9F2012EA3023A00CFFE6D /* Exceptions for "Nocturna" folder in "Nocturna" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 631B5F802EA72D0F00151AD8 /* Nocturna */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		632193572E6D654B000147D5 /* Nocturna */ = {
+		63092A082EAA4C5A00FDE2D4 /* NocturnaNotificationExtension */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				63092BD92EAB035E00FDE2D4 /* Exceptions for "NocturnaNotificationExtension" folder in "Nocturna" target */,
+			);
+			path = NocturnaNotificationExtension;
+			sourceTree = "<group>";
+		};
+		631B5F832EA72D0F00151AD8 /* Nocturna */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				63E9F2012EA3023A00CFFE6D /* Exceptions for "Nocturna" folder in "Nocturna" target */,
+			);
 			path = Nocturna;
 			sourceTree = "<group>";
 		};
-		632193662E6D654D000147D5 /* NocturnaTests */ = {
+		631B5F962EA72D1200151AD8 /* NocturnaTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NocturnaTests;
 			sourceTree = "<group>";
 		};
-		632193702E6D654D000147D5 /* NocturnaUITests */ = {
+		631B5FA02EA72D1200151AD8 /* NocturnaUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NocturnaUITests;
 			sourceTree = "<group>";
@@ -48,21 +76,21 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		632193522E6D654B000147D5 /* Frameworks */ = {
+		631B5F7E2EA72D0F00151AD8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		632193602E6D654D000147D5 /* Frameworks */ = {
+		631B5F902EA72D1200151AD8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		6321936A2E6D654D000147D5 /* Frameworks */ = {
+		631B5F9A2EA72D1200151AD8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -72,22 +100,23 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		6321934C2E6D654B000147D5 = {
+		631B5F782EA72D0F00151AD8 = {
 			isa = PBXGroup;
 			children = (
-				632193572E6D654B000147D5 /* Nocturna */,
-				632193662E6D654D000147D5 /* NocturnaTests */,
-				632193702E6D654D000147D5 /* NocturnaUITests */,
-				632193562E6D654B000147D5 /* Products */,
+				631B5F832EA72D0F00151AD8 /* Nocturna */,
+				631B5F962EA72D1200151AD8 /* NocturnaTests */,
+				631B5FA02EA72D1200151AD8 /* NocturnaUITests */,
+				631B5F822EA72D0F00151AD8 /* Products */,
+				63092A082EAA4C5A00FDE2D4 /* NocturnaNotificationExtension */,
 			);
 			sourceTree = "<group>";
 		};
-		632193562E6D654B000147D5 /* Products */ = {
+		631B5F822EA72D0F00151AD8 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				632193552E6D654B000147D5 /* Nocturna.app */,
-				632193632E6D654D000147D5 /* NocturnaTests.xctest */,
-				6321936D2E6D654D000147D5 /* NocturnaUITests.xctest */,
+				631B5F812EA72D0F00151AD8 /* Nocturna.app */,
+				631B5F932EA72D1200151AD8 /* NocturnaTests.xctest */,
+				631B5F9D2EA72D1200151AD8 /* NocturnaUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,134 +124,136 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		632193542E6D654B000147D5 /* Nocturna */ = {
+		631B5F802EA72D0F00151AD8 /* Nocturna */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 632193772E6D654D000147D5 /* Build configuration list for PBXNativeTarget "Nocturna" */;
+			buildConfigurationList = 631B5FA72EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "Nocturna" */;
 			buildPhases = (
-				632193512E6D654B000147D5 /* Sources */,
-				632193522E6D654B000147D5 /* Frameworks */,
-				632193532E6D654B000147D5 /* Resources */,
+				631B5F7D2EA72D0F00151AD8 /* Sources */,
+				631B5F7E2EA72D0F00151AD8 /* Frameworks */,
+				631B5F7F2EA72D0F00151AD8 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				632193572E6D654B000147D5 /* Nocturna */,
+				63092A082EAA4C5A00FDE2D4 /* NocturnaNotificationExtension */,
+				631B5F832EA72D0F00151AD8 /* Nocturna */,
 			);
 			name = Nocturna;
 			packageProductDependencies = (
 			);
 			productName = Nocturna;
-			productReference = 632193552E6D654B000147D5 /* Nocturna.app */;
+			productReference = 631B5F812EA72D0F00151AD8 /* Nocturna.app */;
 			productType = "com.apple.product-type.application";
 		};
-		632193622E6D654D000147D5 /* NocturnaTests */ = {
+		631B5F922EA72D1200151AD8 /* NocturnaTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6321937A2E6D654D000147D5 /* Build configuration list for PBXNativeTarget "NocturnaTests" */;
+			buildConfigurationList = 631B5FAA2EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "NocturnaTests" */;
 			buildPhases = (
-				6321935F2E6D654D000147D5 /* Sources */,
-				632193602E6D654D000147D5 /* Frameworks */,
-				632193612E6D654D000147D5 /* Resources */,
+				631B5F8F2EA72D1200151AD8 /* Sources */,
+				631B5F902EA72D1200151AD8 /* Frameworks */,
+				631B5F912EA72D1200151AD8 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				632193652E6D654D000147D5 /* PBXTargetDependency */,
+				631B5F952EA72D1200151AD8 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				632193662E6D654D000147D5 /* NocturnaTests */,
+				631B5F962EA72D1200151AD8 /* NocturnaTests */,
 			);
 			name = NocturnaTests;
 			packageProductDependencies = (
 			);
 			productName = NocturnaTests;
-			productReference = 632193632E6D654D000147D5 /* NocturnaTests.xctest */;
+			productReference = 631B5F932EA72D1200151AD8 /* NocturnaTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		6321936C2E6D654D000147D5 /* NocturnaUITests */ = {
+		631B5F9C2EA72D1200151AD8 /* NocturnaUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6321937D2E6D654D000147D5 /* Build configuration list for PBXNativeTarget "NocturnaUITests" */;
+			buildConfigurationList = 631B5FAD2EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "NocturnaUITests" */;
 			buildPhases = (
-				632193692E6D654D000147D5 /* Sources */,
-				6321936A2E6D654D000147D5 /* Frameworks */,
-				6321936B2E6D654D000147D5 /* Resources */,
+				631B5F992EA72D1200151AD8 /* Sources */,
+				631B5F9A2EA72D1200151AD8 /* Frameworks */,
+				631B5F9B2EA72D1200151AD8 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				6321936F2E6D654D000147D5 /* PBXTargetDependency */,
+				631B5F9F2EA72D1200151AD8 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				632193702E6D654D000147D5 /* NocturnaUITests */,
+				631B5FA02EA72D1200151AD8 /* NocturnaUITests */,
 			);
 			name = NocturnaUITests;
 			packageProductDependencies = (
 			);
 			productName = NocturnaUITests;
-			productReference = 6321936D2E6D654D000147D5 /* NocturnaUITests.xctest */;
+			productReference = 631B5F9D2EA72D1200151AD8 /* NocturnaUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		6321934D2E6D654B000147D5 /* Project object */ = {
+		631B5F792EA72D0F00151AD8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1630;
 				LastUpgradeCheck = 1630;
 				TargetAttributes = {
-					632193542E6D654B000147D5 = {
+					631B5F802EA72D0F00151AD8 = {
 						CreatedOnToolsVersion = 16.3;
 					};
-					632193622E6D654D000147D5 = {
+					631B5F922EA72D1200151AD8 = {
 						CreatedOnToolsVersion = 16.3;
-						TestTargetID = 632193542E6D654B000147D5;
+						LastSwiftMigration = 1630;
+						TestTargetID = 631B5F802EA72D0F00151AD8;
 					};
-					6321936C2E6D654D000147D5 = {
+					631B5F9C2EA72D1200151AD8 = {
 						CreatedOnToolsVersion = 16.3;
-						TestTargetID = 632193542E6D654B000147D5;
+						TestTargetID = 631B5F802EA72D0F00151AD8;
 					};
 				};
 			};
-			buildConfigurationList = 632193502E6D654B000147D5 /* Build configuration list for PBXProject "Nocturna" */;
+			buildConfigurationList = 631B5F7C2EA72D0F00151AD8 /* Build configuration list for PBXProject "Nocturna" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 6321934C2E6D654B000147D5;
+			mainGroup = 631B5F782EA72D0F00151AD8;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 632193562E6D654B000147D5 /* Products */;
+			productRefGroup = 631B5F822EA72D0F00151AD8 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				632193542E6D654B000147D5 /* Nocturna */,
-				632193622E6D654D000147D5 /* NocturnaTests */,
-				6321936C2E6D654D000147D5 /* NocturnaUITests */,
+				631B5F802EA72D0F00151AD8 /* Nocturna */,
+				631B5F922EA72D1200151AD8 /* NocturnaTests */,
+				631B5F9C2EA72D1200151AD8 /* NocturnaUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		632193532E6D654B000147D5 /* Resources */ = {
+		631B5F7F2EA72D0F00151AD8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		632193612E6D654D000147D5 /* Resources */ = {
+		631B5F912EA72D1200151AD8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		6321936B2E6D654D000147D5 /* Resources */ = {
+		631B5F9B2EA72D1200151AD8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -232,21 +263,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		632193512E6D654B000147D5 /* Sources */ = {
+		631B5F7D2EA72D0F00151AD8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		6321935F2E6D654D000147D5 /* Sources */ = {
+		631B5F8F2EA72D1200151AD8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		632193692E6D654D000147D5 /* Sources */ = {
+		631B5F992EA72D1200151AD8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -256,20 +287,20 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		632193652E6D654D000147D5 /* PBXTargetDependency */ = {
+		631B5F952EA72D1200151AD8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 632193542E6D654B000147D5 /* Nocturna */;
-			targetProxy = 632193642E6D654D000147D5 /* PBXContainerItemProxy */;
+			target = 631B5F802EA72D0F00151AD8 /* Nocturna */;
+			targetProxy = 631B5F942EA72D1200151AD8 /* PBXContainerItemProxy */;
 		};
-		6321936F2E6D654D000147D5 /* PBXTargetDependency */ = {
+		631B5F9F2EA72D1200151AD8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 632193542E6D654B000147D5 /* Nocturna */;
-			targetProxy = 6321936E2E6D654D000147D5 /* PBXContainerItemProxy */;
+			target = 631B5F802EA72D0F00151AD8 /* Nocturna */;
+			targetProxy = 631B5F9E2EA72D1200151AD8 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		632193752E6D654D000147D5 /* Debug */ = {
+		631B5FA52EA72D1200151AD8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -321,16 +352,18 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		632193762E6D654D000147D5 /* Release */ = {
+		631B5FA62EA72D1200151AD8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -376,14 +409,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		632193782E6D654D000147D5 /* Debug */ = {
+		631B5FA82EA72D1200151AD8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -391,36 +427,29 @@
 				CODE_SIGN_ENTITLEMENTS = Nocturna/Nocturna.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VG43A8ZV6V;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Nocturna/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.Nocturna;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.Nocturna;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 2.4;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		632193792E6D654D000147D5 /* Release */ = {
+		631B5FA92EA72D1200151AD8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -428,161 +457,141 @@
 				CODE_SIGN_ENTITLEMENTS = Nocturna/Nocturna.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VG43A8ZV6V;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Nocturna/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.Nocturna;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.Nocturna;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 2.4;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		6321937B2E6D654D000147D5 /* Debug */ = {
+		631B5FAB2EA72D1200151AD8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.NocturnaTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.NocturnaTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "NocturnaTests/NocturnaTests-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nocturna.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nocturna";
-				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Debug;
 		};
-		6321937C2E6D654D000147D5 /* Release */ = {
+		631B5FAC2EA72D1200151AD8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.NocturnaTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.NocturnaTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "NocturnaTests/NocturnaTests-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nocturna.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nocturna";
-				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Release;
 		};
-		6321937E2E6D654D000147D5 /* Debug */ = {
+		631B5FAE2EA72D1200151AD8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.NocturnaUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.NocturnaUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Nocturna;
-				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Debug;
 		};
-		6321937F2E6D654D000147D5 /* Release */ = {
+		631B5FAF2EA72D1200151AD8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
-				MACOSX_DEPLOYMENT_TARGET = 15.3;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = SG.NocturnaUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soheil.NocturnaUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Nocturna;
-				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		632193502E6D654B000147D5 /* Build configuration list for PBXProject "Nocturna" */ = {
+		631B5F7C2EA72D0F00151AD8 /* Build configuration list for PBXProject "Nocturna" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				632193752E6D654D000147D5 /* Debug */,
-				632193762E6D654D000147D5 /* Release */,
+				631B5FA52EA72D1200151AD8 /* Debug */,
+				631B5FA62EA72D1200151AD8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		632193772E6D654D000147D5 /* Build configuration list for PBXNativeTarget "Nocturna" */ = {
+		631B5FA72EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "Nocturna" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				632193782E6D654D000147D5 /* Debug */,
-				632193792E6D654D000147D5 /* Release */,
+				631B5FA82EA72D1200151AD8 /* Debug */,
+				631B5FA92EA72D1200151AD8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6321937A2E6D654D000147D5 /* Build configuration list for PBXNativeTarget "NocturnaTests" */ = {
+		631B5FAA2EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "NocturnaTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6321937B2E6D654D000147D5 /* Debug */,
-				6321937C2E6D654D000147D5 /* Release */,
+				631B5FAB2EA72D1200151AD8 /* Debug */,
+				631B5FAC2EA72D1200151AD8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6321937D2E6D654D000147D5 /* Build configuration list for PBXNativeTarget "NocturnaUITests" */ = {
+		631B5FAD2EA72D1200151AD8 /* Build configuration list for PBXNativeTarget "NocturnaUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6321937E2E6D654D000147D5 /* Debug */,
-				6321937F2E6D654D000147D5 /* Release */,
+				631B5FAE2EA72D1200151AD8 /* Debug */,
+				631B5FAF2EA72D1200151AD8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 6321934D2E6D654B000147D5 /* Project object */;
+	rootObject = 631B5F792EA72D0F00151AD8 /* Project object */;
 }

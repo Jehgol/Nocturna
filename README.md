@@ -1,24 +1,33 @@
 # Nocturna
 
-Nocturna is a focus and sleep-routine app for iPhone, written in Swift and SwiftUI. It was an individual project for Advanced iOS Development at the University of Technology Sydney in 2025.
+Nocturna is a focus and sleep-routine app for iPhone (iOS 17), written in Swift and SwiftUI. It was an individual project for Advanced iOS Development at the University of Technology Sydney in 2025.
 
-This repository holds the first build, from September 2025. The later version added Core Data storage, Siri shortcuts and a notification extension, and is not uploaded here yet.
+## What it does
 
-## What this build does
-
-- Focus sessions with a countdown, progress and a running total of focus time
-- Routines with a trigger time and repeat days
-- A sleep schedule
-- An onboarding flow, then a home screen that shows the active session and the next routine
-- Local notifications for scheduled items
+- Focus sessions with a countdown, streaks and a wrap-up alert near the end
+- Routines built from timed steps, with repeating reminders
+- A home dashboard and a calendar of upcoming routines
+- A sleep schedule with bedtime and morning reminders
+- Siri shortcuts to start a focus session, start a routine or ask for the next routine
+- Notifications with quick actions such as Snooze and Extend
 
 ## How it is built
 
-- SwiftUI views with a view model each (MVVM)
-- Protocols for routines: `RoutineProtocol`, `Schedulable`, `Notifiable` and `Trackable`
-- `DataManager` saves routines, focus modes and the sleep schedule as JSON files, and saves again whenever they change, using Combine
-- `NotificationManager` wraps `UNUserNotificationCenter`
-- Unit tests for the models, view models and data manager, plus UI smoke tests
+- SwiftUI views with view models (MVVM)
+- Core Data for focus sessions, routines, actions, sleep logs and smart devices
+- A Siri intent handler and a Notification Service extension
+- Services written with async/await
+- XCTest unit and UI tests, 117 test functions in all
+
+## Not finished
+
+- App blocking through Screen Time is scaffolded but not switched on in the Focus tab
+- Smart-home actions for Philips Hue are stubbed
+- Location-based triggers exist in the data model but need more interface work
+
+## History
+
+The first build, from September 2025, stored its data as JSON files. It is in this repository's history.
 
 ## Run it
 
